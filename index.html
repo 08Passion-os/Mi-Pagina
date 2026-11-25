@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Página Personal — Naturaleza y Vida</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="fondo-cayendo" id="fondo"></div>
+
+  <section class="parallax">
+    <h1>MI PAGINA PERSONAL</h1>
+    <p>Esre es una Pagina para mi Examen</p>
+  </section>
+
+  <nav class="menu-navegacion">
+    <ul class="lista-menu">
+      <li><a href="#presentacion" class="enlace-menu">Inicio</a></li>
+      <li><a href="#perfil" class="enlace-menu">Mi Perfil</a></li>
+      <li><a href="#galeria" class="enlace-menu">Galería</a></li>
+      <li><a href="#informacion" class="enlace-menu">Curiosidades</a></li>
+      <li><a href="#tabla" class="enlace-menu">Datos</a></li>
+      <li><a href="#registro" class="enlace-menu">Registro</a></li>
+    </ul>
+  </nav>
+
+  <section class="seccion" id="perfil">
+    <h2>Mi Perfil</h2>
+    <div class="contenedor-perfil">
+      <div class="tarjeta-perfil">
+        <div class="foto-perfil">
+          <img src="img/yo.jpg" alt="Mi foto de perfil" />
+        </div>
+        <div class="info-perfil">
+          <h3>Giselle Celeste Choque Mamani</h3>
+          <p><strong>Curso / Carrera:</strong> Diseño y Programación Web</p>
+          <p><strong>Ciudad:</strong> La Paz, Bolivia</p>
+          <p><strong>Correo:</strong> Cielo@gmail.com</p>
+          <p><strong>Hobbies:</strong> Conocer la naturaleza, leer, escuchar música</p>
+          <p><strong>Me gusta:</strong> Leer y Cocinar</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="contenedor-principal">
+
+    <section class="seccion" id="presentacion">
+      <h2>Bienvenidos a mi espacio</h2>
+      <p>Esta es mi página personal. Aquí encontrarás información, imágenes y mucho más.</p>
+
+<div class="caja-voz">
+  <h3>Sobre las Mariposas</h3>
+  <p>Escribe el texto y dale a escuchar</p>
+
+  <textarea id="textoVoz" rows="5" placeholder="Escribe aquí el mensaje...">Las mariposas son insectos voladores pertenecientes al orden Lepidoptera, conocidos por sus alas cubiertas de escamas microscópicas y su transformación completa mediante metamorfosis</textarea>
+
+  <label for="seleccionVoz">Elige la voz:</label>
+  <select id="seleccionVoz"></select>
+
+  <div class="botones-voz">
+    <button id="btnHablar">▶ Hablar</button>
+    <button id="btnDetener">⏹ Detener</button>
+  </div>
+</div>
+
+    </section>
+
+  <section class="seccion" id="galeria">
+  <h2>Galería de Imágenes Sobre el Espacio</h2>
+  <p>Haz clic en las flechas para navegar por las imágenes</p>
+  
+  <div class="contenedor-ruleta">
+    <button class="btn-ruleta izquierdo" id="anterior">&#10094;</button>
+    
+    <div class="pantalla-ruleta">
+      <div class="imagen-activa" id="img-1">
+        <img src="img/cuerpos.jpg" alt="Flores silvestres" />
+        <p>Cuerpos Celeste- Del Espacio</p>
+      </div>
+      
+      <div class="imagen-oculta" id="img-2">
+        <img src="img/exploracion.jpg" alt="Árboles majestuosos" />
+        <p>Planetas — Pulmones del planeta</p>
+      </div>
+      
+      <div class="imagen-oculta" id="img-3">
+        <img src="img/lactea.jpg" alt="Ríos cristalinos" />
+        <p>Vialactea — Hermosa vista del Espacio</p>
+      </div>
+      
+      <div class="imagen-oculta" id="img-4">
+        <img src="img/sol.jpg" alt="Montañas" />
+        <p>Sol — La Estrella mas brillosa</p>
+      </div>
+
+      <div class="imagen-oculta" id="img-5">
+        <img src="img/telescopio.jpg" alt="Mariposas" />
+        <p>Telescopio- Nos muestra mas sobre el espacio</p>
+      </div>
+    </div>
+    
+    <button class="btn-ruleta derecho" id="siguiente">&#10095;</button>
+  </div>
+</section>
+
+    <section class="seccion" id="informacion">
+      <h2>Pasa el cursor sobre las imágenes</h2>
+      <p>Descubre curiosidades — las imágenes se acercarán al pasar por encima</p>
+      
+      <div class="galeria-imagenes">
+        <div class="tarjeta-imagen">
+          <img src="img/selvas.jpg" alt="El Bosque" />
+          <div class="texto-oculto">
+            <h3>Los Bosques</h3>
+            <p>Los bosques producen gran parte del oxígeno que respiramos. También albergan miles de especies de animales y plantas. ¡Cuídalos!</p>
+          </div>
+        </div>
+        <div class="tarjeta-imagen">
+          <img src="img/agua.jpg" alt="El Agua" />
+          <div class="texto-oculto">
+            <h3>El Agua</h3>
+            <p>Solo el 3% del agua del mundo es dulce y potable. Es un recurso muy valioso que debemos cuidar cada día. No la desperdicies.</p>
+          </div>
+        </div>
+        <div class="tarjeta-imagen">
+          <img src="img/mamiferos.jpg" alt="Los Animales" />
+          <div class="texto-oculto">
+            <h3>🐾 Vida Silvestre</h3>
+            <p>Cada animal cumple una función importante en la naturaleza. Si uno desaparece, se rompe el equilibrio de todo el planeta.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="tabla">
+      <h2>Datos Importantes</h2>
+      <p>Información clave sobre el cuidado de nuestro planeta</p>
+      
+      <div class="contenedor-tabla">
+        <table class="tabla-datos">
+          <thead>
+            <tr>
+              <th>Recurso</th>
+              <th>¿Por qué cuidarlo?</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Árboles</td>
+              <td>Producen oxígeno y absorben dióxido de carbono</td>
+              <td>Plantar árboles, evitar la tala ilegal</td>
+            </tr>
+            <tr>
+              <td>Agua</td>
+              <td>Es esencial para toda forma de vida</td>
+              <td>Cerrar grifos, reutilizar, no contaminar</td>
+            </tr>
+            <tr>
+              <td>Animales</td>
+              <td>Mantienen el equilibrio de los ecosistemas</td>
+              <td>Respetar su hábitat, no comprar animales exóticos</td>
+            </tr>
+            <tr>
+              <td>Plantas</td>
+              <td>Son el inicio de la cadena alimenticia</td>
+              <td>Conservar áreas verdes, usar abono natural</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="seccion" id="registro">
+      <h2>Únete a nuestra comunidad</h2>
+      <p>Regístrate para recibir más información sobre el cuidado de la naturaleza</p>
+
+      <div class="contenedor-formulario">
+        <form id="formulario">
+          <label for="nombre">Nombre completo:</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required />
+
+          <label for="email">Correo electrónico:</label>
+          <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required />
+
+          <label for="edad">Edad:</label>
+          <input type="number" id="edad" name="edad" min="1" max="120" placeholder="Tu edad" required />
+
+          <button type="submit" class="btn-guardar">✅ Guardar mis datos</button>
+        </form>
+      </div>
+
+      <h3>Personas registradas</h3>
+      <div class="contenedor-lista">
+        <ul id="lista-datos"></ul>
+        <button id="limpiar" class="btn-limpiar">Borrar todos los datos</button>
+      </div>
+    </section>
+  </main>
+
+<section class="seccion" id="dialogo">
+  <h2>Hay un Mensaje</h2>
+  <p>Haz clic para ver un mensaje.</p>
+  
+  <button id="btnAbrir">Descubrir mensaje</button>
+
+  <dialog id="miDialogo">
+    <h3>DATO CURIOSO SOBRE EL ESPACIO</h3>
+    <p>Las galaxias tienen unos tamaños que oscilan entre <strong>3.000 y 300.000 años luz de diámetro</strong> separadas por 
+  enormes distancias las unas de las otras. Sin embargo, el Universo es tan absolutamente grande que puede albergar millones de millones de galaxias.
+  Nuestra Vía Láctea no sería más que otra de las 2.000.000.000.000 galaxias que componen nuestro Universo.</p>
+  <button id="btnCerrar">Cerrar</button>
+  </dialog>
+</section>
+
+
+  <footer class="pie-pagina">
+    <p>Giselle Celeste Choque Mamani</p>
+    <p>EXAMEN | Diseño y Programación Web</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
