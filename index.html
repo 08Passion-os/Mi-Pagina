@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mi Página Personal — Naturaleza y Vida</title>
+  <title>Mi Página Personal — El Espacio y el Universo</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -11,7 +11,7 @@
 
   <section class="parallax">
     <h1>MI PAGINA PERSONAL</h1>
-    <p>Esre es una Pagina para mi Examen</p>
+    <p>Este es una Página para mi Examen</p>
   </section>
 
   <nav class="menu-navegacion">
@@ -24,6 +24,44 @@
       <li><a href="#registro" class="enlace-menu">Registro</a></li>
     </ul>
   </nav>
+
+  <section class="seccion-letras-animadas">
+    <div class="scene linea-1">
+      <span class="letter">E</span>
+      <span class="letter">S</span>
+      <span class="letter">P</span>
+      <span class="letter">A</span>
+      <span class="letter">C</span>
+      <span class="letter">I</span>
+      <span class="letter">O</span>
+      <span class="space"></span>
+      <span class="letter">Y</span>
+      <span class="space"></span>
+      <span class="letter">U</span>
+      <span class="letter">N</span>
+      <span class="letter">I</span>
+      <span class="letter">V</span>
+      <span class="letter">E</span>
+      <span class="letter">R</span>
+      <span class="letter">S</span>
+      <span class="letter">O</span>
+    </div>
+
+    <div class="scene linea-2">
+    <span class="letter">D</span>
+    <span class="letter">E</span>
+    <span class="letter">S</span>
+    <span class="letter">C</span>
+    <span class="letter">U</span>
+    <span class="letter">B</span>
+    <span class="letter">R</span>
+    <span class="letter">E</span>
+    <span class="space"></span>
+    <span class="letter">L</span>
+    <span class="letter">O</span>
+    <span class="letter">S</span>
+  </div>
+  </section>
 
   <section class="seccion" id="perfil">
     <h2>Mi Perfil</h2>
@@ -45,128 +83,114 @@
   </section>
 
   <main class="contenedor-principal">
-
     <section class="seccion" id="presentacion">
       <h2>Bienvenidos a mi espacio</h2>
       <p>Esta es mi página personal. Aquí encontrarás información, imágenes y mucho más.</p>
 
-<div class="caja-voz">
-  <h3>Sobre las Mariposas</h3>
-  <p>Escribe el texto y dale a escuchar</p>
-
-  <textarea id="textoVoz" rows="5" placeholder="Escribe aquí el mensaje...">Las mariposas son insectos voladores pertenecientes al orden Lepidoptera, conocidos por sus alas cubiertas de escamas microscópicas y su transformación completa mediante metamorfosis</textarea>
-
-  <label for="seleccionVoz">Elige la voz:</label>
-  <select id="seleccionVoz"></select>
-
-  <div class="botones-voz">
-    <button id="btnHablar">▶ Hablar</button>
-    <button id="btnDetener">⏹ Detener</button>
-  </div>
-</div>
-
+      <div class="caja-voz">
+        <h3>Sobre el Espacio</h3>
+        <p>Escribe el texto y dale a escuchar</p>
+        <textarea id="textoVoz" rows="5" placeholder="Escribe aquí el mensaje...">El espacio exterior, simplemente llamado espacio, es la región del universo que se encuentra más allá de la atmósfera de la Tierra. Es el vacío casi perfecto donde existen estrellas, planetas, galaxias y otros cuerpos celestes.</textarea>
+        <label for="seleccionVoz">Elige la voz:</label>
+        <select id="seleccionVoz"></select>
+        <div class="botones-voz">
+          <button id="btnHablar">▶ Hablar</button>
+          <button id="btnDetener">⏹ Detener</button>
+        </div>
+      </div>
     </section>
 
-  <section class="seccion" id="galeria">
-  <h2>Galería de Imágenes Sobre el Espacio</h2>
-  <p>Haz clic en las flechas para navegar por las imágenes</p>
-  
-  <div class="contenedor-ruleta">
-    <button class="btn-ruleta izquierdo" id="anterior">&#10094;</button>
-    
-    <div class="pantalla-ruleta">
-      <div class="imagen-activa" id="img-1">
-        <img src="img/cuerpos.jpg" alt="Flores silvestres" />
-        <p>Cuerpos Celeste- Del Espacio</p>
+    <section class="seccion" id="galeria">
+      <h2>Galería de Imágenes del Espacio</h2>
+      <p>Haz clic en las flechas para navegar por las imágenes y saber mas sobre el Espacio</p>
+      <div class="contenedor-ruleta">
+        <button class="btn-ruleta izquierdo" id="anterior">&#10094;</button>
+        <div class="pantalla-ruleta">
+          <div class="imagen-activa" id="img-1">
+            <img src="img/cuerpos.jpg" alt="Cuerpos celestes" />
+            <p>Cuerpos Celestes</p>
+          </div>
+          <div class="imagen-oculta" id="img-2">
+            <img src="img/exploracion.jpg" alt="Exploración espacial" />
+            <p>Exploración Espacial</p>
+          </div>
+          <div class="imagen-oculta" id="img-3">
+            <img src="img/lactea.jpg" alt="Vía Láctea" />
+            <p>Vía Láctea — Nuestra Galaxia</p>
+          </div>
+          <div class="imagen-oculta" id="img-4">
+            <img src="img/sol.jpg" alt="El Sol" />
+            <p>El Sol — Nuestra Estrella</p>
+          </div>
+          <div class="imagen-oculta" id="img-5">
+            <img src="img/telescopio.jpg" alt="Telescopio" />
+            <p>Telescopio — Ventana al Universo</p>
+          </div>
+        </div>
+        <button class="btn-ruleta derecho" id="siguiente">&#10095;</button>
       </div>
-      
-      <div class="imagen-oculta" id="img-2">
-        <img src="img/exploracion.jpg" alt="Árboles majestuosos" />
-        <p>Planetas — Pulmones del planeta</p>
-      </div>
-      
-      <div class="imagen-oculta" id="img-3">
-        <img src="img/lactea.jpg" alt="Ríos cristalinos" />
-        <p>Vialactea — Hermosa vista del Espacio</p>
-      </div>
-      
-      <div class="imagen-oculta" id="img-4">
-        <img src="img/sol.jpg" alt="Montañas" />
-        <p>Sol — La Estrella mas brillosa</p>
-      </div>
-
-      <div class="imagen-oculta" id="img-5">
-        <img src="img/telescopio.jpg" alt="Mariposas" />
-        <p>Telescopio- Nos muestra mas sobre el espacio</p>
-      </div>
-    </div>
-    
-    <button class="btn-ruleta derecho" id="siguiente">&#10095;</button>
-  </div>
-</section>
+    </section>
 
     <section class="seccion" id="informacion">
-      <h2>Pasa el cursor sobre las imágenes</h2>
-      <p>Descubre curiosidades — las imágenes se acercarán al pasar por encima</p>
-      
+      <h2>Curiosidades del Espacio</h2>
+      <p>Pasa el cursor sobre las imágenes para descubrir datos increíbles</p>
       <div class="galeria-imagenes">
         <div class="tarjeta-imagen">
-          <img src="img/selvas.jpg" alt="El Bosque" />
+          <img src="img/lactea.jpg" alt="Galaxia" />
           <div class="texto-oculto">
-            <h3>Los Bosques</h3>
-            <p>Los bosques producen gran parte del oxígeno que respiramos. También albergan miles de especies de animales y plantas. ¡Cuídalos!</p>
+            <h3>Vía Láctea</h3>
+            <p>Nuestra galaxia tiene más de 100.000 millones de estrellas y se extendería a lo largo de 100.000 años luz. ¡Es solo una entre miles de millones!</p>
           </div>
         </div>
         <div class="tarjeta-imagen">
-          <img src="img/agua.jpg" alt="El Agua" />
+          <img src="img/sol.jpg" alt="Estrellas" />
           <div class="texto-oculto">
-            <h3>El Agua</h3>
-            <p>Solo el 3% del agua del mundo es dulce y potable. Es un recurso muy valioso que debemos cuidar cada día. No la desperdicies.</p>
+            <h3>Las Estrellas</h3>
+            <p>Las estrellas nacen, brillan durante millones de años y luego mueren. Algunas explotan como supernovas creando elementos que forman planetas y personas.</p>
           </div>
         </div>
         <div class="tarjeta-imagen">
-          <img src="img/mamiferos.jpg" alt="Los Animales" />
+          <img src="img/nebulosas.jpg" alt="Agujero negro" />
           <div class="texto-oculto">
-            <h3>🐾 Vida Silvestre</h3>
-            <p>Cada animal cumple una función importante en la naturaleza. Si uno desaparece, se rompe el equilibrio de todo el planeta.</p>
+            <h3>Agujeros Negros</h3>
+            <p>Son regiones del espacio con una gravedad tan intensa que ni siquiera la luz puede escapar de ellos. Se forman cuando estrellas gigantes mueren.</p>
           </div>
         </div>
       </div>
     </section>
 
     <section class="seccion" id="tabla">
-      <h2>Datos Importantes</h2>
-      <p>Información clave sobre el cuidado de nuestro planeta</p>
-      
+      <h2>Datos del Sistema Solar</h2>
+      <p>Información clave sobre nuestros planetas</p>
       <div class="contenedor-tabla">
         <table class="tabla-datos">
           <thead>
             <tr>
-              <th>Recurso</th>
-              <th>¿Por qué cuidarlo?</th>
-              <th>Acciones</th>
+              <th>Planeta</th>
+              <th>Distancia al Sol</th>
+              <th>Dato Curioso</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td>Árboles</td>
-              <td>Producen oxígeno y absorben dióxido de carbono</td>
-              <td>Plantar árboles, evitar la tala ilegal</td>
+              <td>Mercurio</td>
+              <td>57,9 millones de km</td>
+              <td>No tiene atmósfera significativa</td>
             </tr>
             <tr>
-              <td>Agua</td>
-              <td>Es esencial para toda forma de vida</td>
-              <td>Cerrar grifos, reutilizar, no contaminar</td>
+              <td>Tierra</td>
+              <td>149,6 millones de km</td>
+              <td>El único conocido con vida</td>
             </tr>
             <tr>
-              <td>Animales</td>
-              <td>Mantienen el equilibrio de los ecosistemas</td>
-              <td>Respetar su hábitat, no comprar animales exóticos</td>
+              <td>Júpiter</td>
+              <td>778,5 millones de km</td>
+              <td>Cabe todo el resto de planetas dentro de él</td>
             </tr>
             <tr>
-              <td>Plantas</td>
-              <td>Son el inicio de la cadena alimenticia</td>
-              <td>Conservar áreas verdes, usar abono natural</td>
+              <td>Neptuno</td>
+              <td>4.500 millones de km</td>
+              <td>Tiene vientos supersónicos</td>
             </tr>
           </tbody>
         </table>
@@ -175,23 +199,18 @@
 
     <section class="seccion" id="registro">
       <h2>Únete a nuestra comunidad</h2>
-      <p>Regístrate para recibir más información sobre el cuidado de la naturaleza</p>
-
+      <p>Regístrate para recibir más información sobre el espacio</p>
       <div class="contenedor-formulario">
         <form id="formulario">
           <label for="nombre">Nombre completo:</label>
           <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required />
-
           <label for="email">Correo electrónico:</label>
           <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required />
-
           <label for="edad">Edad:</label>
           <input type="number" id="edad" name="edad" min="1" max="120" placeholder="Tu edad" required />
-
           <button type="submit" class="btn-guardar">✅ Guardar mis datos</button>
         </form>
       </div>
-
       <h3>Personas registradas</h3>
       <div class="contenedor-lista">
         <ul id="lista-datos"></ul>
@@ -200,25 +219,21 @@
     </section>
   </main>
 
-<section class="seccion" id="dialogo">
-  <h2>Hay un Mensaje</h2>
-  <p>Haz clic para ver un mensaje.</p>
-  
-  <button id="btnAbrir">Descubrir mensaje</button>
-
-  <dialog id="miDialogo">
-    <h3>DATO CURIOSO SOBRE EL ESPACIO</h3>
-    <p>Las galaxias tienen unos tamaños que oscilan entre <strong>3.000 y 300.000 años luz de diámetro</strong> separadas por 
-  enormes distancias las unas de las otras. Sin embargo, el Universo es tan absolutamente grande que puede albergar millones de millones de galaxias.
-  Nuestra Vía Láctea no sería más que otra de las 2.000.000.000.000 galaxias que componen nuestro Universo.</p>
-  <button id="btnCerrar">Cerrar</button>
-  </dialog>
-</section>
-
+  <section class="seccion mensaje-seccion" id="dialogo">
+    <h2>Mensaje del Universo</h2>
+    <p>Haz clic para ver un mensaje especial</p>
+    <button id="btnAbrir">✨ Descubrir mensaje</button>
+    <dialog id="miDialogo">
+      <h3>DATO CURIOSO</h3>
+      <p>Las galaxias tienen tamaños que oscilan entre <strong>3.000 y 300.000 años luz</strong> de diámetro. El Universo es tan grande que puede albergar billones de galaxias. Nuestra Vía Láctea es solo una de unas <strong>2 billones</strong> de galaxias en el universo observable. ¡Somos muy pequeños!</p>
+      <button id="btnCerrar">Cerrar</button>
+    </dialog>
+  </section>
 
   <footer class="pie-pagina">
-    <p>Giselle Celeste Choque Mamani</p>
-    <p>EXAMEN | Diseño y Programación Web</p>
+    <p><strong>Giselle Celeste Choque Mamani</strong></p>
+    <p>EXAMEN — Diseño y Programación Web 1</p>
+    <p>Pagina Personal</p>
   </footer>
 
   <script src="script.js"></script>
